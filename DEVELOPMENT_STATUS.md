@@ -1,2 +1,2 @@
-# v0.5 — Missing Thirteenth Page
-Three spells, five direct targets, fifteen authored outcomes, stackable reversible enchantments, persistent world and clues, three ending variants, optional synthesized sound. Browser tests pending. NPC reactions are limited; full story director and modular refactor remain future work.
+# v0.6 — Living Willowmere
+Persistent illustrated transformations, 20 discoverable object-specific combination entries, spell projectile and impact animation, NPC positions responding to enchantments, wild magic collection. Existing save and chapter retained. NPC movement currently relocates with ambient sway rather than pathfinding. Browser verification pending.
