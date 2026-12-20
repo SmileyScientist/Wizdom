@@ -1,0 +1,48 @@
+name: Deploy Wizdom
+on:
+  push:
+    branches: [main, feature/alpha-v0.1]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: stable
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/alpha-v0.1
+          path: alpha
+          persist-credentials: false
+      - name: Assemble static site
+        run: |
+          mkdir -p site/preview
+          for f in index.html style.css main.py engine.py pyscript.toml chapters; do
+            if [ -e "stable/$f" ]; then cp -r "stable/$f" site/; fi
+            if [ -e "alpha/$f" ]; then cp -r "alpha/$f" site/preview/; fi
+          done
+          touch site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
