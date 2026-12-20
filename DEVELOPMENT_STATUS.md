@@ -1,2 +1,2 @@
-# Alpha v0.4 — Wandering spellbook
-Six randomized spell pages with matching events, optional helpful or mischievous casts, animated effects, persistent collection and relationship counters, and a hidden door after three casts. Existing village and quest retained. Browser validation pending. Events are authored variants, not fully procedural narratives. New adventure resets active spell but retains collection and history.
+# v0.5 — Missing Thirteenth Page
+Three spells, five direct targets, fifteen authored outcomes, stackable reversible enchantments, persistent world and clues, three ending variants, optional synthesized sound. Browser tests pending. NPC reactions are limited; full story director and modular refactor remain future work.
