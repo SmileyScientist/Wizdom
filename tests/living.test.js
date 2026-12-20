@@ -1,0 +1,1 @@
+const assert=require('node:assert/strict');const L=require('../chapters/living.js');let l=L.init({});for(let i=0;i<4;i++){L.next(l,()=>0);L.resolve(l,'help')}assert.equal(L.level(l),2);assert.equal(l.xp,100);assert.equal(l.memory.length,4);console.log('living engine passed');

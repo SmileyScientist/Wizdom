@@ -1,2 +1,2 @@
-# v0.6 — Living Willowmere
-Persistent illustrated transformations, 20 discoverable object-specific combination entries, spell projectile and impact animation, NPC positions responding to enchantments, wild magic collection. Existing save and chapter retained. NPC movement currently relocates with ambient sway rather than pathfinding. Browser verification pending.
+# v0.7 living world prototype
+15 authored encounter templates, 5 personalities, persistent trust and memory, 2 levels and 6 spells, optional encounter tracker, weather, existing chapter. Character-to-character simulation, deeper branching mystery and distinct advanced spell visuals remain future work. Browser and engine tests not yet executed.
